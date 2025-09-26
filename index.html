@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juego de Blackjack</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main">
+      <!-- Pantalla de inicio -->
+      <div id="pantalla-inicio" class="pantalla-inicio">
+        <h1>♠︎ Blackjack Básico</h1>
+        <button id="btn-jugar" class="btn-jugar">Jugar</button>
+      </div>
+
+      <!-- Juego -->
+      <div id="juego" class="juego" style="display: none">
+        <div class="container">
+          <h1>♠︎ Blackjack Básico</h1>
+          <div class="status">
+            <p><strong>Jugador:</strong></p>
+            <div id="jugador-cartas"></div>
+            <p><span id="jugador-puntos">0</span> puntos</p>
+
+            <p><strong>Crupier:</strong></p>
+            <div id="crupier-cartas"></div>
+            <p><span id="crupier-puntos">0</span> puntos</p>
+          </div>
+
+          <div id="resultado"></div>
+
+          <div class="buttons">
+            <button id="btn-pedir">Pedir carta</button>
+            <button id="btn-plantarse">Plantarse</button>
+            <button id="btn-nuevo">Reiniciar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
